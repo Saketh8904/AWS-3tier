@@ -126,8 +126,6 @@ cd docker-local-deployment
 docker-compose up -d
 ```
 
-Access at: http://localhost:3000
-
 ---
 
 **Stack:** Terraform | Docker | AWS | Node.js | Go | PostgreSQL
